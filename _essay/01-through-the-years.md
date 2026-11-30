@@ -6,6 +6,8 @@ order: 1
 <!-- image objectid=twrs-001; file/link=1594437691784.jpeg; Figure 1. NOAA -->
 <!-- Immersive transition: fade-slow -->
 
+
+
 ## Deep In The Heart
 
 The University of Idaho's Taylor Wilderness Research Station, embedded within the heart of the Frank Church-River of No Return Wilderness, predates the Frank Church-River of No Return designation. Established in 1969 - five years after the Wilderness Act was passed in Congress - Taylor Ranch was established as a unique wilderness research station. For 50 plus years its 65 acre-campus has supported research and education programming on the social and ecological processes in wilderness. Surrounded by 2.39 million acres of wilderness, Taylor Ranch provides outstanding access, facilities, and logistical support for research focused on ecological processes in a natural environment.
@@ -23,7 +25,6 @@ To provide some perspective on TWRS’s history, geography, ecology, and researc
 
 The Nez Perce and Shoshone-Bannock tribes consider the Big Creek Tributary as part of their ancestral homelands. Other tribes have overlapped them in this region, including the Shoshone-Paiute, Confederated Salish, and Kootenai. The tribal connections with Big Creek as well as the Middle Fork of the Salmon River, Main Salmon River, and the entire wilderness area have existed since time immemorial and are still in the making [34].
 
-{% include feature/image.html objectid="twrs-005" width="75" %}
 
 The *Nimiipuu* or Nez Perce people moved throughout present day Idaho, Oregon, Washington, Montana, and Wyoming. Their off-reservation inherent rights have been upheld and allow for tribal members to fish, hunt, gather, and graze livestock on open unclaimed lands outside their reservation. This has allowed them to preserve their *nimiipuu’neewit* (traditional Nez Perce life-ways) [35,36].
 
@@ -87,3 +88,6 @@ Use this interactive map to explore images through the years, some of which date
 Big Creek, which flows through Taylor Ranch, is a major tributary to the Middle Fork of the Salmon river. Not only does it support a wide variety of flora and fauna in this vast wilderness, but it has also been a secluded thoroughfare for humans for centuries. Indigenous tribes used these lands for hunting and as the gold rush began, prospectors began traversing the steep hillsides in search of wealth. Although the area was still remote and far from true civilization, a few people found their home along this river drainage surrounded by steep mountainsides.
 
 <!-- Web map objectid=twrs-094; Big Creek Area Map_All; ArcGIS item=https://www.arcgis.com/home/item.html?id=d1f77f0f7b634f4facd0689651daaf1d; ID_Hydrology - PNW_Rivers ArcGIS layer=https://services9.arcgis.com/6EuFgO4fLTqfNOhu/arcgis/rest/services/ID_Hydrology/FeatureServer/4 | ID_Hydrology - ID_Streams ArcGIS layer=https://services9.arcgis.com/6EuFgO4fLTqfNOhu/arcgis/rest/services/ID_Hydrology/FeatureServer/3 | ID_Hydrology - ID_Watersheds ArcGIS layer=https://services9.arcgis.com/6EuFgO4fLTqfNOhu/arcgis/rest/services/ID_Hydrology/FeatureServer/2 | ID_Hydrology - ID_WaterBodies ArcGIS layer=https://services9.arcgis.com/6EuFgO4fLTqfNOhu/arcgis/rest/services/ID_Hydrology/FeatureServer/1 | Big Creek Images GeoJSON=/maps/big-creek-images.geojson objectid=twrs-014; source=https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Big_Creek_Images/FeatureServer/0 | National Wilderness Preservation System GeoJSON=/maps/national-wilderness-preservation-system-taylor-area.geojson objectid=twrs-003; Taylor map extent subset; source=https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Wilderness_Areas_in_the_United_States/FeatureServer/0 | Non-Federal Lands within Wilderness GeoJSON=/maps/non-federal-lands-within-wilderness-taylor-area.geojson objectid=twrs-004; Taylor map extent subset; source=https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Wilderness_Areas_in_the_United_States/FeatureServer/1 -->
+
+
+
