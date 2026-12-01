@@ -3,4 +3,19 @@
     This allows you to override any CollectionBuilder or Bootstrap CSS without modifying the base theme files directly.
 */
 
+// ── Sidecar scrolly (layout="sidecar") overrides ──
+$sidecar-text-width: 35%;        // text column; image gets the rest (default 45%)
+$sidecar-margin-color: var(--bs-body-bg);  // color of the bars around the image (default light gray)
+
+@media (min-width: 769px) {
+    .scrolly-section.scrolly-sidecar {
+        grid-template-columns: $sidecar-text-width (100% - $sidecar-text-width);
+    }
+}
+
+.scrolly-section.scrolly-sidecar .scrolly-sticky { 
+    background: $sidecar-margin-color;
+
+
+}
 
