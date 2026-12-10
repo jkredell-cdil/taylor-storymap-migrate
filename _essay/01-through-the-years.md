@@ -12,6 +12,9 @@ order: 1
 
 The University of Idaho's Taylor Wilderness Research Station, embedded within the heart of the Frank Church-River of No Return Wilderness, predates the Frank Church-River of No Return designation. Established in 1969 - five years after the Wilderness Act was passed in Congress - Taylor Ranch was established as a unique wilderness research station. For 50 plus years its 65 acre-campus has supported research and education programming on the social and ecological processes in wilderness. Surrounded by 2.39 million acres of wilderness, Taylor Ranch provides outstanding access, facilities, and logistical support for research focused on ecological processes in a natural environment.
 
+{% include essay/feature/aside.html
+   text="this is where the map should go" %}
+
 This story map was created to share what a wonderful and unique place Taylor Wilderness Research Station (TWRS) is. TWRS is a wonderfully unique place, in part, because of its remote location. Even though only a limited number of visitors come to TWRS, it holds a special place in the heart of each visitor.
 
 To provide some perspective on TWRS’s history, geography, ecology, and research, these maps highlight important locations and landmarks. Many people have been key players in the forming of TWRS into what it is today. As you scroll down hopefully you will be transported to another time and place but will also see the complex ways in which many parts move together to form ideas around the concept of wilderness, specifically the Frank Church River of No Return Wilderness.
@@ -22,10 +25,7 @@ To provide some perspective on TWRS’s history, geography, ecology, and researc
 
 <!-- Web map objectid=twrs-002; Designated Wilderness Areas; ArcGIS item=https://www.arcgis.com/home/item.html?id=d1f77f0f7b634f4facd0689651daaf1d; ID_Hydrology - PNW_Rivers ArcGIS layer=https://services9.arcgis.com/6EuFgO4fLTqfNOhu/arcgis/rest/services/ID_Hydrology/FeatureServer/4 | ID_Hydrology - ID_Streams ArcGIS layer=https://services9.arcgis.com/6EuFgO4fLTqfNOhu/arcgis/rest/services/ID_Hydrology/FeatureServer/3 | ID_Hydrology - ID_Watersheds ArcGIS layer=https://services9.arcgis.com/6EuFgO4fLTqfNOhu/arcgis/rest/services/ID_Hydrology/FeatureServer/2 | ID_Hydrology - ID_WaterBodies ArcGIS layer=https://services9.arcgis.com/6EuFgO4fLTqfNOhu/arcgis/rest/services/ID_Hydrology/FeatureServer/1 | Big_Creek_Images ArcGIS layer=https://services.arcgis.com/WLhB60Nqwp4NnHz3/arcgis/rest/services/Big_Creek_Images/FeatureServer/0 | National Wilderness Preservation System GeoJSON=/maps/national-wilderness-preservation-system-taylor-area.geojson objectid=twrs-003; Taylor map extent subset; source=https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Wilderness_Areas_in_the_United_States/FeatureServer/0 | Non-Federal Lands within Wilderness GeoJSON=/maps/non-federal-lands-within-wilderness-taylor-area.geojson objectid=twrs-004; Taylor map extent subset; source=https://services1.arcgis.com/ERdCHt0sNM6dENSD/arcgis/rest/services/Wilderness_Areas_in_the_United_States/FeatureServer/1 -->
 
-
-
 {% include essay/feature/scrolly-media.html objectid="twrs-005" layout="sidecar" %}
-
 
 
 ## Indigenous Peoples Connections to the Landscape
