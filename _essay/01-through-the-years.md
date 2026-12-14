@@ -5,7 +5,7 @@ part: Part 1
 ---
 
 <!-- image objectid=twrs-001; file/link=1594437691784.jpeg; Figure 1. NOAA -->
-{% include feature/image.html objectid="twrs-001" caption="Figure 1. NOAA" width="100" %}
+{% include feature/image.html objectid="twrs-001" caption="" width="100" %}
 
 <!-- Immersive transition: fade-slow -->
 
@@ -56,6 +56,8 @@ Dealing with dramatically changing weather conditions and the remote location of
 
 {% include essay/feature/scrolly-step.html objectid="twrs-007" %}
 
+## The Lewis Place
+
 Although a private man, "Cougar" Dave was known throughout Idaho and even across the United States by the time of his death in 1936. Born in Yoncalla, OR sometime between 1844 and 1855 he moved to Idaho as a young man and never returned to his family's farm. He preferred life in the central Idaho mountains. In 1879 he signed on as a packer for the two-mule ammunition train in the Sheepeater Campaign, in which the Army stepped in to protect miners from supposed attacks and raids from local Indigenous Tribes. Receiving pressure from miners to protect them, the Army dispatched two forces into the mountains to subdue the Dukudeka (Sheepeaters) and take them to the Fort Hall reservation [2,3].
 
 It was during this time that Dave Lewis first saw the land along Big Creek. He went on to do some prospecting and packing here and there, but eventually ended up settling along Big Creek in 1918 when he was in his early seventies. Although many tall tales are centered around Dave Lewis and his big game hunting expeditions which often centered around killing cougars and once involved him chasing down one of the last grizzlies in the area. Lewis preferred to live a simple life, keeping to himself with his dogs, sheep, and mountains filled with big game. At the time, no predator management practices were in place, many predatory animals were treated as a threat and extirpated. As his name assumes, Cougar Dave was known for killing cougars. It is said that Dave Lewis killed over 1,000 cougars in his lifetime. While living along Big Creek, Dave's fame spread as a big game outfitter for many wealthy and well-known men. "Uncle Dave" was highlighted in newspapers in the West from the *Sunday Oregonian* and *The Idaho Statesman* all the way to the *Nashville Banner* and the *New York Times*. Hunters traveled far and wide to hunt with the old Idaho legend who was now well into his 80's.
@@ -80,6 +82,8 @@ One of Dave's friends recommended he try to claim his land and so he began the d
 {% include feature/image.html objectid="twrs-010" caption="Figure 4." %}
 
 <!-- Immersive transition: fade-slow -->
+
+## The Wilderness
 
 Establishing the Idaho Primitive Area started with a conversation around a campfire in the wild heartland of the Idaho mountains. During a hunting trip off of Big Creek, a main tributary of the Middle Fork of the Salmon River, on October 1927, a lumber executive, the Idaho governor, a mining executive, district forester, photographer, and old hunter sat there discussing whether the land around them should become a game preserve or a primitive area. This discussion sparked a dream that would eventually come to fruition. Wilderness preservation was a growing topic in state and country governments of Idaho, and in 1931, the Idaho Primitive Area was set aside as 1,087,744 acres of Idaho wilderness [4].
 

@@ -11,6 +11,8 @@ Jess Taylor met Dave Lewis while on a hunt in 1933. They became friends, and Jes
 
 <!-- Immersive transition: fade-slow -->
 
+## Taylor Wilderness Research Station University of Idaho
+
 Maurice Hornocker began conducting mountain lion research with his winter headquarters at Taylor Ranch. He thought that the University of Idaho should purchase the ranch as a wilderness field station. He discussed the plan with several University officials and in 1969, a purchase agreement was reached. The University bought Jess Taylor's Ranch for $100,000 and agreed to allow the Taylor's to maintain a lifetime tenancy on their cabin and use of the airstrip. For several years, a variety of research was conducted in the area, alongside an outfitting business. Several caretakers came and went during this time. Although TWRS had been established in 1972, it wasn't until 1982, when Dr. Ed Krumpe became director of TWRS that the University decided to make it a full time research center. Jim & Holly Akenson were hired by the University to be full-time managers of TWRS [8, 9].
 
 [University purchasing the ranch from the Taylor's.](https://www.lib.uidaho.edu/digital/taylor-archive/items/twrs579.html)
@@ -24,6 +26,8 @@ Maurice Hornocker began conducting mountain lion research with his winter headqu
 ## TWRS Tour
 
 <!-- Tour-photo records: twrs-100 through twrs-112. Marker properties in /maps/twrs-tour.geojson use story_media_objectid to refer to each CSV record. -->
+
+## Taylor Wilderness Research Station
 
 The Taylor Wilderness Research Station is accessed by a 35 mile hike from Big Creek, by horse, or by plane. It is the most remote station in the contiguous 48 United States.
 
